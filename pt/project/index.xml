@@ -197,7 +197,7 @@
       <description>&lt;h2 id=&#34;rede-de-herbários-espectrais-da-amazônia-espectroscopia-e-inteligência-artificial-para-a-identificação-automatizada-da-biodiversidade-em-herbários-amazônicos--herbspectra-amazônia&#34;&gt;&lt;strong&gt;Rede de Herbários Espectrais da Amazônia: Espectroscopia e inteligência artificial para a identificação automatizada da biodiversidade em herbários amazônicos – HerbSpectra-Amazônia&lt;/strong&gt;&lt;/h2&gt;
 &lt;h3 id=&#34;descrição&#34;&gt;&lt;strong&gt;Descrição&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;Tecnologias inovadoras aplicadas à botânica são essenciais para a conservação e o uso sustentável da biodiversidade, especialmente em regiões megadiversas como a Amazônia. A correta identificação de espécies é um requisito básico para iniciativas em biotecnologia, restauração e monitoramento ambiental. Na Amazônia, esse processo depende dos herbários e da taxonomia tradicional, que enfrentam limitações diante da alta diversidade e complexidade morfológica das espécies. A espectroscopia no visível e infravermelho próximo tem se mostrado uma ferramenta promissora para superar esses desafios, permitindo identificar espécies de forma rápida e não destrutiva. Esta proposta visa modernizar a taxonomia botânica na região amazônica, tornando-a mais eficiente, acessível e integrada a tecnologias digitais. Hipotetizamos que é possível criar uma rede de  herbários espectrais padronizados na Amazônia e aplicá-los em sistemas de Inteligência Artificial (IA) para identificação de espécies. Contamos com a colaboração de dezesseis instituições nacionais e internacionais. São dez herbários executores, sendo cinco brasileiros (AM, AC, RR e dois no PA,) e cinco de países da OTCA (Bolívia, Colômbia, Peru e dois no Equador), todos com alto nível de interesse em desenvolver esta proposta: digitalizar espectralmente suas coleções, construir herbários espectrais e aplicar IA no reconhecimento da biodiversidade. A metodologia envolve a consolidação de uma rede de herbários amazônicos treinados para leitura espectral padronizada de espécimes herborizados com um MicroNIR (900–1700 nm). Esses dados serão utilizados para treinar algoritmos de IA com o objetivo de identificar espécies automaticamente em diferentes regiões da Amazônia. As outras seis instituições colaboradoras trarão o suporte para avançar tecnologicamente as atividades da rede espectral. A proposta inclui também capacitações, fortalecimento da ciência regional e modernização das coleções biológicas da Amazônia.&lt;/p&gt;
-&lt;p&gt;Saiba mais no site do HerbSpectra-Amazon.&lt;/p&gt;
+&lt;p&gt;Saiba mais no &lt;a href=&#34;https://herbspectraamazonia.github.io/&#34; target=&#34;_blank&#34;&gt;site&lt;/a&gt; do HerbSpectra-Amazônia.&lt;/p&gt;
 &lt;h3 id=&#34;links-relacionados&#34;&gt;&lt;strong&gt;Link(s) relacionados&lt;/strong&gt;&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href=&#34;https://github.com/ccvasconcelos/herbspectraamazonia&#34;&gt;https://github.com/ccvasconcelos/herbspectraamazonia&lt;/a&gt;&lt;/li&gt;
@@ -216,11 +216,8 @@
       <pubDate>Sat, 01 Mar 2025 00:00:00 +0000</pubDate>
       <guid>https://ccvasconcelos.github.io/pt/project/iapt-2025/</guid>
       <description>&lt;h2 id=&#34;construindo-uma-biblioteca-espectral-de-infravermelho-próximo-para-revelar-novas-espécies-de-ecclinusa-sapotaceae-chrysophylloideae-na-américa-do-sul&#34;&gt;&lt;strong&gt;Construindo uma biblioteca espectral de infravermelho próximo para revelar novas espécies de Ecclinusa (Sapotaceae, Chrysophylloideae) na América do Sul&lt;/strong&gt;&lt;/h2&gt;
-&lt;div class=&#34;alert alert-warning&#34;&gt;
-  &lt;div&gt;
-    Página em construção&amp;hellip;
-  &lt;/div&gt;
-&lt;/div&gt;
+&lt;h3 id=&#34;descrição&#34;&gt;&lt;strong&gt;Descrição&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;em&gt;Ecclinusa&lt;/em&gt; (Sapotaceae, Chrysophylloideae) é um gênero de árvores sul-americanas com espécies muito parecidas entre si, o que dificulta a identificação e esconde espécies ainda não descritas. Neste projeto, apoiado pela &lt;strong&gt;IAPT Research Grant (2025)&lt;/strong&gt;, estou construindo uma biblioteca espectral de infravermelho próximo (NIR) a partir de exsicatas de herbário de &lt;em&gt;Ecclinusa&lt;/em&gt;, comparando diferentes espectrômetros, inclusive um aparelho portátil de baixo custo. A biblioteca vai apoiar a delimitação das espécies e a descoberta de espécies novas no gênero.&lt;/p&gt;
 </description>
     </item>
     
@@ -269,7 +266,7 @@
       <description>&lt;h2 id=&#34;popularização-do-uso-da-assinatura-espectral-da-espécie-na-identificação-das-árvores-do-manejo-florestal-sustentável-na-amazônia---spectrapop&#34;&gt;&lt;strong&gt;Popularização do uso da Assinatura Espectral da Espécie na identificação das árvores do Manejo Florestal Sustentável na Amazônia - SpectraPop&lt;/strong&gt;&lt;/h2&gt;
 &lt;h3 id=&#34;descrição&#34;&gt;&lt;strong&gt;Descrição&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;Erros na identificação de espécies madeireiras afetam toda a cadeia produtiva do manejo florestal, desde a sustentabilidade do manejo de espécies de alto valor comercial para futuros ciclos de exploração, até a fiscalização e a venda e comercialização da madeira. Assim, buscando aprimorar o processo de identificação de espécies para o manejo florestal sustentável, esta proposta visa desenvolver e popularizar o uso da assinatura espetral das espécies na identificação de espécies de alto valor comercial. O uso combinado de instrumentos de alta tecnologia e técnicas apropriadas para discriminar espécies arbóreas é necessário para melhorar o sistema de inventário da biodiversidade em países tropicais. A espetroscopia foliar no infravermelho próximo tem-se mostrado promissora na discriminação de espécies vegetais. Desta forma, pretendemos produzir um herbário espetral, utilizar protocolos, testar equipamentos mais acessíveis e treinar pessoas de diferentes grupos da sociedade. Assim, acreditamos na popularização do uso dessa ferramenta desenvolvida no Instituto Nacional de Pesquisas da Amazônia para melhorar a qualidade das identificações do manejo florestal na Amazônia. A popularização e aplicação dessa ferramenta aumentará a sustentabilidade do manejo florestal no estado do Amazonas. Desta forma, esta proposta visa desenvolver e popularizar uma tecnologia que beneficiará o Amazonas ambiental, social e economicamente.&lt;/p&gt;
-&lt;p&gt;Saiba mais no &lt;a href=&#34;https://spectrapop.netlify.app/&#34; target=&#34;_blank&#34;&gt;site&lt;/a&gt; do SpectraPop.&lt;/p&gt;
+&lt;p&gt;Saiba mais no &lt;a href=&#34;https://spectrapop.github.io/&#34; target=&#34;_blank&#34;&gt;site&lt;/a&gt; do SpectraPop.&lt;/p&gt;
 &lt;h3 id=&#34;links-relacionados&#34;&gt;&lt;strong&gt;Link(s) relacionado(s)&lt;/strong&gt;&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href=&#34;https://github.com/ccvasconcelos/spectrapop&#34;&gt;https://github.com/ccvasconcelos/spectrapop&lt;/a&gt;&lt;/li&gt;
@@ -961,11 +958,9 @@
       <pubDate>Thu, 01 Sep 2022 00:00:00 +0000</pubDate>
       <guid>https://ccvasconcelos.github.io/pt/project/tree-growth-increment/</guid>
       <description>&lt;h2 id=&#34;crescimento-e-incremento-de-árvores-de-diferentes-grupos-funcionais-na-terra-firme-da-amazônia-central&#34;&gt;&lt;strong&gt;Crescimento e incremento de árvores de diferentes grupos funcionais na Terra Firme da Amazônia Central&lt;/strong&gt;&lt;/h2&gt;
-&lt;div class=&#34;alert alert-warning&#34;&gt;
-  &lt;div&gt;
-    Página em construção&amp;hellip;
-  &lt;/div&gt;
-&lt;/div&gt;
+&lt;h3 id=&#34;descrição&#34;&gt;&lt;strong&gt;Descrição&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;Estudo do crescimento e do incremento em diâmetro de árvores de diferentes grupos funcionais nas florestas de terra firme da Amazônia Central, desenvolvido pelo Grupo Ecologia, Monitoramento e Uso Sustentável de Áreas Úmidas (MAUA/INPA).&lt;/p&gt;
+&lt;p&gt;Atuei como &lt;strong&gt;pesquisadora colaboradora&lt;/strong&gt; (2022–2023), em paralelo ao projeto HydroTraits.&lt;/p&gt;
 </description>
     </item>
     
@@ -1211,11 +1206,9 @@
       <pubDate>Sat, 01 Apr 2017 00:00:00 +0000</pubDate>
       <guid>https://ccvasconcelos.github.io/pt/project/forest-response/</guid>
       <description>&lt;h2 id=&#34;como-as-florestas-da-amazônia-central-respondem-às-variações-climáticas-efeitos-sobre-dinâmica-florestal-e-sinergia-com-a-fragmentação-florestal&#34;&gt;&lt;strong&gt;Como as florestas da Amazônia Central respondem às variações climáticas? Efeitos sobre dinâmica florestal e sinergia com a fragmentação florestal&lt;/strong&gt;&lt;/h2&gt;
-&lt;div class=&#34;alert alert-warning&#34;&gt;
-  &lt;div&gt;
-    Página em construção&amp;hellip;
-  &lt;/div&gt;
-&lt;/div&gt;
+&lt;h3 id=&#34;descrição&#34;&gt;&lt;strong&gt;Descrição&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;Projeto desenvolvido no âmbito do Projeto Dinâmica Biológica de Fragmentos Florestais (PDBFF/INPA), ao norte de Manaus, sobre como as florestas da Amazônia Central respondem às variações climáticas e como esses efeitos interagem com a fragmentação florestal.&lt;/p&gt;
+&lt;p&gt;Atuei como &lt;strong&gt;assistente de pesquisa&lt;/strong&gt; (2017–2018), apoiando o monitoramento fenológico e a coleta de dados sobre a história natural de espécies arbóreas em florestas contínuas e fragmentadas (veja também o projeto &lt;em&gt;Monitoramento fenológico&lt;/em&gt;).&lt;/p&gt;
 </description>
     </item>
     
@@ -1225,11 +1218,9 @@
       <pubDate>Sat, 01 Apr 2017 00:00:00 +0000</pubDate>
       <guid>https://ccvasconcelos.github.io/pt/project/phenology/</guid>
       <description>&lt;h2 id=&#34;monitoramento-fenológico-e-história-natural-de-espécies-arbóreas-em-florestas-contínuas-e-fragmentadas-ao-norte-de-manaus-amazônia-central&#34;&gt;&lt;strong&gt;Monitoramento fenológico e história natural de espécies arbóreas em florestas contínuas e fragmentadas ao Norte de Manaus, Amazônia Central&lt;/strong&gt;&lt;/h2&gt;
-&lt;div class=&#34;alert alert-warning&#34;&gt;
-  &lt;div&gt;
-    Página em construção&amp;hellip;
-  &lt;/div&gt;
-&lt;/div&gt;
+&lt;h3 id=&#34;descrição&#34;&gt;&lt;strong&gt;Descrição&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;Monitoramento fenológico (floração e frutificação) e estudos de história natural de espécies arbóreas em florestas contínuas e fragmentadas nas reservas do Projeto Dinâmica Biológica de Fragmentos Florestais (PDBFF/INPA), ao norte de Manaus, Amazônia Central.&lt;/p&gt;
+&lt;p&gt;Atuei como &lt;strong&gt;assistente de pesquisa&lt;/strong&gt; (2017–2018).&lt;/p&gt;
 </description>
     </item>
     
@@ -1239,11 +1230,8 @@
       <pubDate>Wed, 01 Jul 2015 00:00:00 +0000</pubDate>
       <guid>https://ccvasconcelos.github.io/pt/project/besans/</guid>
       <description>&lt;h2 id=&#34;bio-economia-e-serviços-de-ecossistemas-de-sementes-nativas-da-amazônia---besans&#34;&gt;&lt;strong&gt;Bio-Economia e Serviços de Ecossistemas de Sementes Nativas da Amazônia - BESANS&lt;/strong&gt;&lt;/h2&gt;
-&lt;div class=&#34;alert alert-warning&#34;&gt;
-  &lt;div&gt;
-    Página em construção&amp;hellip;
-  &lt;/div&gt;
-&lt;/div&gt;
+&lt;h3 id=&#34;descrição&#34;&gt;&lt;strong&gt;Descrição&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;Projeto financiado pelo Newton Fund (2015) e liderado pelo Royal Botanic Gardens, Kew, em parceria com o Instituto Nacional de Pesquisas da Amazônia (INPA), a Universidade Federal do Amazonas (UFAM) e a Universidade Federal de Lavras (UFLA). O projeto estudou a cadeia de suprimento de sementes nativas da Amazônia — desenvolvimento, produção, beneficiamento e armazenamento das sementes — e ofereceu capacitação em biologia e conservação de sementes a integrantes da Rede de Sementes da Amazônia, estudantes e produtores de sementes e mudas, fortalecendo o Centro de Sementes Nativas do Amazonas, em Manaus.&lt;/p&gt;
 </description>
     </item>
     
@@ -1341,11 +1329,9 @@
       <pubDate>Mon, 01 Dec 2014 00:00:00 +0000</pubDate>
       <guid>https://ccvasconcelos.github.io/pt/project/ataic/</guid>
       <description>&lt;h2 id=&#34;manejo-comunitário-integrado-de-recursos-ambientais-do-estuário-amazônico&#34;&gt;&lt;strong&gt;Manejo comunitário integrado de recursos ambientais do estuário amazônico&lt;/strong&gt;&lt;/h2&gt;
-&lt;div class=&#34;alert alert-warning&#34;&gt;
-  &lt;div&gt;
-    Página em construção&amp;hellip;
-  &lt;/div&gt;
-&lt;/div&gt;
+&lt;h3 id=&#34;descrição&#34;&gt;&lt;strong&gt;Descrição&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;Projeto da Embrapa Amapá voltado ao manejo comunitário integrado dos recursos florestais das várzeas do estuário amazônico, desenvolvido em parceria com comunidades agroextrativistas da região, como a Associação dos Trabalhadores Agroextrativistas da Ilha das Cinzas (ATAIC).&lt;/p&gt;
+&lt;p&gt;Participei como &lt;strong&gt;estudante de graduação&lt;/strong&gt; (2012–2015) no laboratório dos Drs. Marcelino Guedes e Ana Lira-Guedes (Embrapa Amapá), com estudos sobre frutos, sementes e plântulas de espécies arbóreas de várzea.&lt;/p&gt;
 </description>
     </item>
     
@@ -1450,11 +1436,9 @@
       <pubDate>Thu, 01 Mar 2012 00:00:00 +0000</pubDate>
       <guid>https://ccvasconcelos.github.io/pt/project/florestam/</guid>
       <description>&lt;h2 id=&#34;ecologia-e-manejo-florestal-para-o-uso-múltiplo-das-várzeas-do-estuário-amazônico&#34;&gt;&lt;strong&gt;Ecologia e Manejo Florestal para o Uso Múltiplo das Várzeas do Estuário Amazônico&lt;/strong&gt;&lt;/h2&gt;
-&lt;div class=&#34;alert alert-warning&#34;&gt;
-  &lt;div&gt;
-    Página em construção&amp;hellip;
-  &lt;/div&gt;
-&lt;/div&gt;
+&lt;h3 id=&#34;descrição&#34;&gt;&lt;strong&gt;Descrição&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;Projeto da Embrapa Amapá sobre ecologia e manejo florestal de uso múltiplo nas florestas de várzea do estuário amazônico, que gerou conhecimento sobre a estrutura, a dinâmica e a regeneração de espécies arbóreas importantes para as comunidades ribeirinhas.&lt;/p&gt;
+&lt;p&gt;Participei como &lt;strong&gt;estudante de graduação&lt;/strong&gt; (2012–2015) no laboratório dos Drs. Marcelino Guedes e Ana Lira-Guedes (Embrapa Amapá). Trabalhos deste período incluem o primeiro registro de &lt;em&gt;Pouteria franciscana&lt;/em&gt; no Amapá, a morfologia de plântulas dessa espécie e a ecologia de &lt;em&gt;Pentaclethra macroloba&lt;/em&gt;.&lt;/p&gt;
 </description>
     </item>
     
@@ -1538,11 +1522,8 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ccvasconcelos.github.io/pt/project/collab/</guid>
       <description>&lt;h2 id=&#34;colaborações-em-diferentes-áreas&#34;&gt;&lt;strong&gt;Colaborações em diferentes áreas&lt;/strong&gt;&lt;/h2&gt;
-&lt;div class=&#34;alert alert-warning&#34;&gt;
-  &lt;div&gt;
-    Página em construção&amp;hellip;
-  &lt;/div&gt;
-&lt;/div&gt;
+&lt;h3 id=&#34;descrição&#34;&gt;&lt;strong&gt;Descrição&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;Ao longo da minha trajetória, colaborei com colegas de diferentes instituições em temas que vão além das minhas linhas principais de pesquisa: ecologia de florestas de várzea, fitopatologia e extratos vegetais, modelagem de distribuição de espécies, árvores gigantes da Amazônia, bambus, educação inclusiva, entre outros. As publicações resultantes dessas parcerias estão listadas abaixo.&lt;/p&gt;
 </description>
     </item>
     

@@ -197,7 +197,7 @@ NEOSHORTFALLS will enhance our understanding of the ecological processes that su
       <description>&lt;h2 id=&#34;amazon-spectral-herbarium-network-spectroscopy-and-artificial-intelligence-for-the-automated-identification-of-biodiversity-in-amazonian-herbaria---herbspectra-amazon&#34;&gt;&lt;strong&gt;Amazon Spectral Herbarium Network: Spectroscopy and artificial intelligence for the automated identification of biodiversity in Amazonian herbaria - HerbSpectra-Amazon&lt;/strong&gt;&lt;/h2&gt;
 &lt;h3 id=&#34;description&#34;&gt;&lt;strong&gt;Description&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;Innovative technologies applied to botany are essential for the conservation and sustainable use of biodiversity, especially in megadiverse regions such as the Amazon. The correct identification of species is a basic requirement for initiatives in biotechnology, restoration, and environmental monitoring. In the Amazon, this process depends on herbariums and traditional taxonomy, which face limitations given the high diversity and morphological complexity of species. Visible and near-infrared spectroscopy has proven to be a promising tool for overcoming these challenges, allowing species to be identified quickly and non-destructively. This proposal aims to modernize botanical taxonomy in the Amazon region, making it more efficient, accessible, and integrated with digital technologies. We hypothesize that it is possible to create a network of standardized spectral herbaria in the Amazon and apply them in Artificial Intelligence (AI) systems for species identification. We count on the collaboration of sixteen national and international institutions. There are ten executing herbaria, five of which are Brazilian (AM, AC, RR, and two in PA) and five from ACTO countries (Bolivia, Colombia, Peru, and two in Ecuador), all with a high level of interest in developing this proposal: spectrally digitizing their collections, building spectral herbaria, and applying AI to biodiversity recognition. The methodology involves consolidating a network of Amazonian herbaria trained in standardized spectral reading of herbarium specimens with a MicroNIR (900–1700 nm). This data will be used to train AI algorithms to automatically identify species in different regions of the Amazon. The other six collaborating institutions will provide support to advance the spectral network’s activities technologically. The proposal also includes training, strengthening regional science, and modernizing the Amazon’s biological collections.&lt;/p&gt;
-&lt;p&gt;Find out more on the HerbSpectra-Amazon website.&lt;/p&gt;
+&lt;p&gt;Find out more on the HerbSpectra-Amazon &lt;a href=&#34;https://herbspectraamazonia.github.io/en/&#34; target=&#34;_blank&#34;&gt;website&lt;/a&gt;.&lt;/p&gt;
 &lt;h3 id=&#34;related-links&#34;&gt;&lt;strong&gt;Related link(s)&lt;/strong&gt;&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href=&#34;https://github.com/ccvasconcelos/herbspectraamazonia&#34;&gt;https://github.com/ccvasconcelos/herbspectraamazonia&lt;/a&gt;&lt;/li&gt;
@@ -216,11 +216,8 @@ NEOSHORTFALLS will enhance our understanding of the ecological processes that su
       <pubDate>Sat, 01 Mar 2025 00:00:00 +0000</pubDate>
       <guid>https://ccvasconcelos.github.io/en/project/iapt-2025/</guid>
       <description>&lt;h2 id=&#34;building-a-near-infrared-spectral-library-to-reveal-new-species-of-ecclinusa-sapotaceae-chrysophylloideae-in-south-america&#34;&gt;&lt;strong&gt;Building a near-infrared spectral library to reveal new species of Ecclinusa (Sapotaceae, Chrysophylloideae) in South America&lt;/strong&gt;&lt;/h2&gt;
-&lt;div class=&#34;alert alert-warning&#34;&gt;
-  &lt;div&gt;
-    Page under construction&amp;hellip;
-  &lt;/div&gt;
-&lt;/div&gt;
+&lt;h3 id=&#34;description&#34;&gt;&lt;strong&gt;Description&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;em&gt;Ecclinusa&lt;/em&gt; (Sapotaceae, Chrysophylloideae) is a genus of South American trees whose species are very similar to one another, which makes identification difficult and hides species that are still undescribed. In this project, supported by an &lt;strong&gt;IAPT Research Grant (2025)&lt;/strong&gt;, I am building a near-infrared (NIR) spectral library from herbarium specimens of &lt;em&gt;Ecclinusa&lt;/em&gt;, comparing different spectrometers, including a low-cost portable device. The library will support species delimitation and the discovery of new species in the genus.&lt;/p&gt;
 </description>
     </item>
     
@@ -269,7 +266,7 @@ NEOSHORTFALLS will enhance our understanding of the ecological processes that su
       <description>&lt;h2 id=&#34;popularizing-the-use-of-the-species-spectral-signature-to-identify-trees-in-sustainable-forest-management-in-the-amazon---spectra-pop&#34;&gt;&lt;strong&gt;Popularizing the use of the Species Spectral Signature to identify trees in Sustainable Forest Management in the Amazon - Spectra Pop&lt;/strong&gt;&lt;/h2&gt;
 &lt;h3 id=&#34;description&#34;&gt;&lt;strong&gt;Description&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;Errors in the identification of timber species affect the entire production chain in forest management, from the sustainability of the management of species with high commercial value for future harvesting cycles, to inspection and the sale and marketing of timber. Therefore, in an effort to improve the process of identifying species for sustainable forest management, this proposal aims to develop and popularize the use of the species&#39; spectral signature in the identification of high-value commercial species. The combined use of high-tech instruments and appropriate techniques to discriminate tree species is necessary to improve the biodiversity inventory system in tropical countries. Near-infrared leaf spectroscopy has shown promise for discriminating plant species. In this way, we intend to produce a spectral herbarium, use protocols, test more accessible equipment and train people from different groups in society. Thus, we believe in popularizing the use of this tool developed at the National Institute for Amazonian Research to improve the quality of forest management identifications in the Amazon. The popularization and application of this tool will increase the sustainability of forest management in the state of Amazonas. In this way, this proposal aims to develop and popularize technology that will benefit Amazonas environmentally, socially and economically.&lt;/p&gt;
-&lt;p&gt;Find out more on the SpectraPop &lt;a href=&#34;https://spectrapop.netlify.app/&#34; target=&#34;_blank&#34;&gt;website&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Find out more on the SpectraPop &lt;a href=&#34;https://spectrapop.github.io/en/&#34; target=&#34;_blank&#34;&gt;website&lt;/a&gt;.&lt;/p&gt;
 &lt;h3 id=&#34;related-links&#34;&gt;&lt;strong&gt;Related link(s)&lt;/strong&gt;&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href=&#34;https://github.com/ccvasconcelos/spectrapop&#34;&gt;https://github.com/ccvasconcelos/spectrapop&lt;/a&gt;&lt;/li&gt;
@@ -961,11 +958,9 @@ NEOSHORTFALLS will enhance our understanding of the ecological processes that su
       <pubDate>Thu, 01 Sep 2022 00:00:00 +0000</pubDate>
       <guid>https://ccvasconcelos.github.io/en/project/tree-growth-increment/</guid>
       <description>&lt;h2 id=&#34;growth-and-increment-of-trees-from-different-functional-groups-in-the-terra-firme-of-the-central-amazon&#34;&gt;&lt;strong&gt;Growth and increment of trees from different functional groups in the Terra Firme of the Central Amazon&lt;/strong&gt;&lt;/h2&gt;
-&lt;div class=&#34;alert alert-warning&#34;&gt;
-  &lt;div&gt;
-    Page under construction&amp;hellip;
-  &lt;/div&gt;
-&lt;/div&gt;
+&lt;h3 id=&#34;description&#34;&gt;&lt;strong&gt;Description&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;A study of growth and diameter increment of trees from different functional groups in the terra firme forests of Central Amazonia, carried out by the Ecology, Monitoring and Sustainable Use of Wetlands research group (MAUA/INPA).&lt;/p&gt;
+&lt;p&gt;I worked as a &lt;strong&gt;research associate&lt;/strong&gt; (2022–2023), alongside the HydroTraits project.&lt;/p&gt;
 </description>
     </item>
     
@@ -1211,11 +1206,9 @@ NEOSHORTFALLS will enhance our understanding of the ecological processes that su
       <pubDate>Sat, 01 Apr 2017 00:00:00 +0000</pubDate>
       <guid>https://ccvasconcelos.github.io/en/project/forest-response/</guid>
       <description>&lt;h2 id=&#34;how-do-the-forests-of-the-central-amazon-respond-to-climate-variations-effects-on-forest-dynamics-and-synergy-with-forest-fragmentation&#34;&gt;&lt;strong&gt;How do the forests of the Central Amazon respond to climate variations? Effects on forest dynamics and synergy with forest fragmentation&lt;/strong&gt;&lt;/h2&gt;
-&lt;div class=&#34;alert alert-warning&#34;&gt;
-  &lt;div&gt;
-    Page under construction&amp;hellip;
-  &lt;/div&gt;
-&lt;/div&gt;
+&lt;h3 id=&#34;description&#34;&gt;&lt;strong&gt;Description&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;A project carried out within the Biological Dynamics of Forest Fragments Project (BDFFP/INPA), north of Manaus, on how Central Amazonian forests respond to climate variation and how these effects interact with forest fragmentation.&lt;/p&gt;
+&lt;p&gt;I worked as a &lt;strong&gt;research assistant&lt;/strong&gt; (2017–2018), supporting phenological monitoring and data collection on the natural history of tree species in continuous and fragmented forests (see also the &lt;em&gt;Phenological monitoring&lt;/em&gt; project).&lt;/p&gt;
 </description>
     </item>
     
@@ -1225,11 +1218,9 @@ NEOSHORTFALLS will enhance our understanding of the ecological processes that su
       <pubDate>Sat, 01 Apr 2017 00:00:00 +0000</pubDate>
       <guid>https://ccvasconcelos.github.io/en/project/phenology/</guid>
       <description>&lt;h2 id=&#34;phenological-monitoring-and-natural-history-of-tree-species-in-continuous-and-fragmented-forests-north-of-manaus-central-amazonia&#34;&gt;&lt;strong&gt;Phenological monitoring and natural history of tree species in continuous and fragmented forests north of Manaus, Central Amazonia&lt;/strong&gt;&lt;/h2&gt;
-&lt;div class=&#34;alert alert-warning&#34;&gt;
-  &lt;div&gt;
-    Page under construction&amp;hellip;
-  &lt;/div&gt;
-&lt;/div&gt;
+&lt;h3 id=&#34;description&#34;&gt;&lt;strong&gt;Description&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;Phenological monitoring (flowering and fruiting) and natural history studies of tree species in continuous and fragmented forests in the reserves of the Biological Dynamics of Forest Fragments Project (BDFFP/INPA), north of Manaus, Central Amazonia.&lt;/p&gt;
+&lt;p&gt;I worked as a &lt;strong&gt;research assistant&lt;/strong&gt; (2017–2018).&lt;/p&gt;
 </description>
     </item>
     
@@ -1239,11 +1230,8 @@ NEOSHORTFALLS will enhance our understanding of the ecological processes that su
       <pubDate>Wed, 01 Jul 2015 00:00:00 +0000</pubDate>
       <guid>https://ccvasconcelos.github.io/en/project/besans/</guid>
       <description>&lt;h2 id=&#34;bio-economy-and-ecosystem-services-of-native-amazonian-seeds---besans&#34;&gt;&lt;strong&gt;Bio-Economy and Ecosystem Services of Native Amazonian Seeds - BESANS&lt;/strong&gt;&lt;/h2&gt;
-&lt;div class=&#34;alert alert-warning&#34;&gt;
-  &lt;div&gt;
-    Page under construction&amp;hellip;
-  &lt;/div&gt;
-&lt;/div&gt;
+&lt;h3 id=&#34;description&#34;&gt;&lt;strong&gt;Description&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;A project funded by the Newton Fund (2015) and led by the Royal Botanic Gardens, Kew, in partnership with the National Institute of Amazonian Research (INPA), the Federal University of Amazonas (UFAM), and the Federal University of Lavras (UFLA). It examined the supply chain of native Amazonian seeds — seed development, yield, processing, and storage — and trained members of the Amazon Seed Network, students, and seed and seedling producers in seed biology and conservation, strengthening the Amazon Native Seed Centre in Manaus.&lt;/p&gt;
 </description>
     </item>
     
@@ -1341,11 +1329,9 @@ NEOSHORTFALLS will enhance our understanding of the ecological processes that su
       <pubDate>Mon, 01 Dec 2014 00:00:00 +0000</pubDate>
       <guid>https://ccvasconcelos.github.io/en/project/ataic/</guid>
       <description>&lt;h2 id=&#34;integrated-community-management-of-environmental-resources-in-the-amazon-estuary&#34;&gt;&lt;strong&gt;Integrated community management of environmental resources in the Amazon estuary&lt;/strong&gt;&lt;/h2&gt;
-&lt;div class=&#34;alert alert-warning&#34;&gt;
-  &lt;div&gt;
-    Page under construction&amp;hellip;
-  &lt;/div&gt;
-&lt;/div&gt;
+&lt;h3 id=&#34;description&#34;&gt;&lt;strong&gt;Description&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;An Embrapa Amapá project focused on integrated community management of forest resources in the floodplains of the Amazon estuary, carried out in partnership with local agroextractivist communities such as the Association of Agroextractivist Workers of Ilha das Cinzas (ATAIC).&lt;/p&gt;
+&lt;p&gt;I took part as an &lt;strong&gt;undergraduate student&lt;/strong&gt; (2012–2015) in the lab of Drs. Marcelino Guedes and Ana Lira-Guedes (Embrapa Amapá), studying fruits, seeds, and seedlings of floodplain tree species.&lt;/p&gt;
 </description>
     </item>
     
@@ -1450,11 +1436,9 @@ NEOSHORTFALLS will enhance our understanding of the ecological processes that su
       <pubDate>Thu, 01 Mar 2012 00:00:00 +0000</pubDate>
       <guid>https://ccvasconcelos.github.io/en/project/florestam/</guid>
       <description>&lt;h2 id=&#34;ecology-and-forest-management-for-multiple-use-of-floodplains-in-the-amazonian-estuary&#34;&gt;&lt;strong&gt;Ecology and forest management for multiple use of floodplains in the Amazonian estuary&lt;/strong&gt;&lt;/h2&gt;
-&lt;div class=&#34;alert alert-warning&#34;&gt;
-  &lt;div&gt;
-    Page under construction&amp;hellip;
-  &lt;/div&gt;
-&lt;/div&gt;
+&lt;h3 id=&#34;description&#34;&gt;&lt;strong&gt;Description&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;An Embrapa Amapá project on ecology and multiple-use forest management in the floodplain forests of the Amazon estuary, which generated knowledge on the structure, dynamics, and regeneration of tree species important to riverine communities.&lt;/p&gt;
+&lt;p&gt;I took part as an &lt;strong&gt;undergraduate student&lt;/strong&gt; (2012–2015) in the lab of Drs. Marcelino Guedes and Ana Lira-Guedes (Embrapa Amapá). Work from this period includes the first record of &lt;em&gt;Pouteria franciscana&lt;/em&gt; in Amapá, the seedling morphology of this species, and the ecology of &lt;em&gt;Pentaclethra macroloba&lt;/em&gt;.&lt;/p&gt;
 </description>
     </item>
     
@@ -1538,11 +1522,8 @@ NEOSHORTFALLS will enhance our understanding of the ecological processes that su
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ccvasconcelos.github.io/en/project/collab/</guid>
       <description>&lt;h2 id=&#34;collaborations-in-different-fields&#34;&gt;&lt;strong&gt;Collaborations in different fields&lt;/strong&gt;&lt;/h2&gt;
-&lt;div class=&#34;alert alert-warning&#34;&gt;
-  &lt;div&gt;
-    Page under construction&amp;hellip;
-  &lt;/div&gt;
-&lt;/div&gt;
+&lt;h3 id=&#34;description&#34;&gt;&lt;strong&gt;Description&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;Throughout my career I have collaborated with colleagues from different institutions on topics beyond my main research lines: floodplain forest ecology, phytopathology and plant extracts, species distribution modeling, Amazonian giant trees, bamboo, inclusive education, among others. The publications resulting from these partnerships are listed below.&lt;/p&gt;
 </description>
     </item>
     

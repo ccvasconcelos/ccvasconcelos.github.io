@@ -5,12 +5,20 @@
     <link>https://ccvasconcelos.github.io/pt/publication/</link>
       <atom:link href="https://ccvasconcelos.github.io/pt/publication/index.xml" rel="self" type="application/rss+xml" />
     <description>Publications</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>pt-br</language><copyright>© 2026 Caroline C. Vasconcelos</copyright><lastBuildDate>Tue, 21 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>pt-br</language><copyright>© 2026 Caroline C. Vasconcelos</copyright><lastBuildDate>Mon, 14 Sep 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://ccvasconcelos.github.io/media/icon_hud01bc5e4a8731c18442efb73e372c3f8_4419_512x512_fill_lanczos_center_2.png</url>
       <title>Publications</title>
       <link>https://ccvasconcelos.github.io/pt/publication/</link>
     </image>
+    
+    <item>
+      <title>Integrating morphometric and spectral evidence for species discrimination in Amazonian trees: a case study of Carapa (Meliaceae)</title>
+      <link>https://ccvasconcelos.github.io/pt/publication/2026-amoedo-et-al-preprint-life-sciences/</link>
+      <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://ccvasconcelos.github.io/pt/publication/2026-amoedo-et-al-preprint-life-sciences/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Species recognition in herbaria and standing trees using an accessible portable spectrometer</title>
@@ -73,6 +81,14 @@
       <link>https://ccvasconcelos.github.io/pt/publication/2026-lima-et-al-article-jem/</link>
       <pubDate>Thu, 15 Jan 2026 00:00:00 +0000</pubDate>
       <guid>https://ccvasconcelos.github.io/pt/publication/2026-lima-et-al-article-jem/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Modeling spatial distribution of Amazonian functional composition and diversity using satellite embeddings</title>
+      <link>https://ccvasconcelos.github.io/pt/publication/2026-nakamura-et-al-preprint-ssrn/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://ccvasconcelos.github.io/pt/publication/2026-nakamura-et-al-preprint-ssrn/</guid>
       <description></description>
     </item>
     
