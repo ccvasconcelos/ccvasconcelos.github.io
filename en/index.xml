@@ -5,12 +5,28 @@
     <link>https://ccvasconcelos.github.io/en/</link>
       <atom:link href="https://ccvasconcelos.github.io/en/index.xml" rel="self" type="application/rss+xml" />
     <description>Caroline C. Vasconcelos</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><copyright>© 2026 Caroline C. Vasconcelos</copyright><lastBuildDate>Mon, 14 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><copyright>© 2026 Caroline C. Vasconcelos</copyright><lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://ccvasconcelos.github.io/media/icon_hud01bc5e4a8731c18442efb73e372c3f8_4419_512x512_fill_lanczos_center_2.png</url>
       <title>Caroline C. Vasconcelos</title>
       <link>https://ccvasconcelos.github.io/en/</link>
     </image>
+    
+    <item>
+      <title>Image-based quality control of Amazonian tree seeds for forest restoration</title>
+      <link>https://ccvasconcelos.github.io/en/publication/2026-bastos-et-al-preprint-research-square/</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://ccvasconcelos.github.io/en/publication/2026-bastos-et-al-preprint-research-square/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>R script and example data to calculate IUCN Red List Criterion B spatial parameters using ConR</title>
+      <link>https://ccvasconcelos.github.io/en/publication/2026-vasconcelos-fair-zenodo/</link>
+      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://ccvasconcelos.github.io/en/publication/2026-vasconcelos-fair-zenodo/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Integrating morphometric and spectral evidence for species discrimination in Amazonian trees: a case study of Carapa (Meliaceae)</title>
